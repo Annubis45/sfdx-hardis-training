@@ -40,7 +40,7 @@
         "course": "https://sfdx-hardis-training.cloudity.com"
       },
       "issuedOn": "2026-12-27",
-      "issuedAt": "2026-12-27T17:20:23Z",
+      "issuedAt": "2026-12-27T17:28:33Z",
       "evidence": [
         {
           "type": "Repository",
@@ -48,7 +48,7 @@
         },
         {
           "type": "ClaimIssue",
-          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/494"
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/495"
         }
       ],
       "image": "https://sfdx-hardis-training.cloudity.com/badges/img/selmadelalic-level-2.svg",
