@@ -2,8 +2,8 @@
 
 # Course statistics
 
-Read every Monday and after every badge awarded, from the public repositories of the 148 learners who set up the course, and from the badges they claimed.
-Last update: 2026-12-27.
+Read every Monday and after every badge awarded, from the public repositories of the 150 learners who set up the course, and from the badges they claimed.
+Last update: 2026-12-28.
 
 ## Started and completed
 
@@ -11,9 +11,9 @@ A level is started when its first branch exists in the learner's repository, and
 
 | Level | Started | Share of learners | Completed | Share of started |
 |---|---|---|---|---|
-| Level 1 - Contributor basics | 147 | 99% | 95 | 65% |
-| Level 2 - Contributor advanced | 84 | 57% | 49 | 58% |
-| Level 3 - Release Manager | 50 | 34% | 28 | 56% |
+| Level 1 - Contributor basics | 149 | 99% | 96 | 64% |
+| Level 2 - Contributor advanced | 85 | 57% | 49 | 58% |
+| Level 3 - Release Manager | 50 | 33% | 28 | 56% |
 
 ## Time spent
 
@@ -21,7 +21,7 @@ The median time of the learners who went through, next to the estimate each lab 
 
 | Level | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Level 1 - Contributor basics | 1 h 30 | 1 h 31 | 33 min | 88 |
+| Level 1 - Contributor basics | 1 h 30 | 1 h 31 | 33 min | 89 |
 | Level 2 - Contributor advanced | 4 h | 8 h 09 | 2 h 03 | 47 |
 | Level 3 - Release Manager | 6 h 55 | 8 h 34 | 2 h 46 | 18 |
 
@@ -29,19 +29,19 @@ The median time of the learners who went through, next to the estimate each lab 
 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Labs 1.3 to 1.6 | 1 h 05 | 53 min | 17 min | 96 |
-| Lab 1.7 | 25 min | 27 min | 7 min | 106 |
+| Labs 1.3 to 1.6 | 1 h 05 | 53 min | 17 min | 97 |
+| Lab 1.7 | 25 min | 27 min | 7 min | 108 |
 
 ### Level 2 - Contributor advanced
 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Labs 2.1 and 2.2 | 40 min | 1 h 09 | 26 min | 69 |
-| Lab 2.3 | 30 min | 49 min | 15 min | 67 |
+| Labs 2.1 and 2.2 | 40 min | 1 h 08 | 26 min | 70 |
+| Lab 2.3 | 30 min | 49 min | 15 min | 68 |
 | Lab 2.4 | 30 min | 1 h 04 | 17 min | 60 |
 | Lab 2.5 | 30 min | 25 min | 7 min | 58 |
 | Lab 2.6 | 25 min | 29 min | 10 min | 58 |
-| Lab 2.7 | 35 min | 44 min | 11 min | 54 |
+| Lab 2.7 | 35 min | 44 min | 11 min | 56 |
 | Lab 2.8 | 20 min | 25 min | 7 min | 52 |
 | Lab 2.9 | 30 min | 49 min | 14 min | 50 |
 
@@ -65,11 +65,11 @@ From the learners who ran **Check my work** at the end of each lab: their receip
 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Lab 1.3 | 10 min | 9 min | 6 min | 47 |
-| Lab 1.4 | 15 min | 12 min | 7 min | 48 |
-| Lab 1.5 | 20 min | 16 min | 5 min | 50 |
-| Lab 1.6 | 20 min | 20 min | 5 min | 50 |
-| Lab 1.7 | 25 min | 27 min | 7 min | 53 |
+| Lab 1.3 | 10 min | 9 min | 6 min | 48 |
+| Lab 1.4 | 15 min | 12 min | 7 min | 49 |
+| Lab 1.5 | 20 min | 16 min | 5 min | 51 |
+| Lab 1.6 | 20 min | 20 min | 5 min | 51 |
+| Lab 1.7 | 25 min | 28 min | 7 min | 54 |
 | Lab 2.1 | 15 min | 45 min | 12 min | 25 |
 | Lab 2.2 | 25 min | 36 min | 17 min | 25 |
 | Lab 2.3 | 30 min | 50 min | 15 min | 26 |
